@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="MT_Protector">
+        <item quantity="other">Delete source files</item>
+        <item quantity="one">Delete source file</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110001">
+        <item quantity="other">Delete source files after compression</item>
+        <item quantity="one">Delete source file after compression</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110002">
+        <item quantity="other">Delete source files after extraction</item>
+        <item quantity="one">Delete source file after extraction</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110003">
+        <item quantity="other">Fast forward %d seconds</item>
+        <item quantity="one">Fast forward %d second</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110004">
+        <item quantity="other">Rewind %d seconds</item>
+        <item quantity="one">Rewind %d second</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110005">
+        <item quantity="other">Files: %d</item>
+        <item quantity="one">File: %d</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110006">
+        <item quantity="other">Folders: %d</item>
+        <item quantity="one">Folder: %d</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110007">
+        <item quantity="other">%d new notifications</item>
+        <item quantity="one">%d new notification</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110008">
+        <item quantity="other">%d days ago</item>
+        <item quantity="one">%d day ago</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110009">
+        <item quantity="other">%d hours ago</item>
+        <item quantity="one">%d hour ago</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f11000a">
+        <item quantity="other">%d minutes ago</item>
+        <item quantity="one">%d minute ago</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f11000b">
+        <item quantity="other">%d seconds ago</item>
+        <item quantity="one">%d second ago</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f11000c">
+        <item quantity="other">%d other interfaces</item>
+        <item quantity="one">%d other interface</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f11000d">
+        <item quantity="other">%d translation interfaces</item>
+        <item quantity="one">%d translation interface</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f11000e">
+        <item quantity="other">Split into %d files</item>
+        <item quantity="one">Split into %d file</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f11000f">
+        <item quantity="other">%d tasks are running</item>
+        <item quantity="one">%d task is running</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110010">
+        <item quantity="other">%d sessions</item>
+        <item quantity="one">%d session</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110011">
+        <item quantity="other">VIP expires in %d days</item>
+        <item quantity="one">VIP expires in %d day</item>
+    </plurals>
+</resources>

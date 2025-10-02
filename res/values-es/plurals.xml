@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110003">
+        <item quantity="other">Avanzar %d segundos</item>
+        <item quantity="one">Avanzar %d segundo</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110004">
+        <item quantity="other">Retroceder %d segundos</item>
+        <item quantity="one">Retroceder %d segundo</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110007">
+        <item quantity="other">%d notificaciones nuevas</item>
+        <item quantity="one">%d notificación nueva</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110008">
+        <item quantity="other">Hace %d días</item>
+        <item quantity="one">Hace %d día</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110009">
+        <item quantity="other">Hace %d horas</item>
+        <item quantity="one">Hace %d hora</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f11000a">
+        <item quantity="other">Hace %d minutos</item>
+        <item quantity="one">Hace %d minuto</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f11000b">
+        <item quantity="other">Hace %d segundos</item>
+        <item quantity="one">Hace %d segundo</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f11000c">
+        <item quantity="other">%d otras interfaces</item>
+        <item quantity="one">%d otra interfaz</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f11000d">
+        <item quantity="other">%d interfaces de traducción</item>
+        <item quantity="one">%d interfaz de traducción</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110010">
+        <item quantity="other">%d sesiones</item>
+        <item quantity="one">%d sesión</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110011">
+        <item quantity="other">Tu cuenta VIP termina en %d días</item>
+        <item quantity="one">Tu cuenta VIP termina en %d día</item>
+    </plurals>
+</resources>

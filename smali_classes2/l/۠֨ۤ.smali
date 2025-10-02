@@ -1,0 +1,24 @@
+.class public abstract Ll/۠֨ۤ;
+.super Ljava/lang/Object;
+.source "14E2"
+
+
+# static fields
+.field public static final ᩳ:Ll/۠֨ۤ;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    .line 53
+    new-instance v0, Ll/ܳ֨ۤ;
+
+    .line 52
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 53
+    sput-object v0, Ll/۠֨ۤ;->ᩳ:Ll/۠֨ۤ;
+
+    return-void
+.end method

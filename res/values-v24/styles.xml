@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="APKTOOL_DUPLICATE_style_0x7f130054" parent="@android:style/TextAppearance.Material.Widget.Button.Borderless.Colored" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f130055" parent="@android:style/TextAppearance.Material.Widget.Button.Colored" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f130073" parent="@style/APKTOOL_DUPLICATE_style_0x7f1300cb" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f130075" parent="@style/APKTOOL_DUPLICATE_style_0x7f1300cc" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f130079" parent="@style/APKTOOL_DUPLICATE_style_0x7f1300cd" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f13007b" parent="@style/APKTOOL_DUPLICATE_style_0x7f1300ce" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1300ab" parent="@style/APKTOOL_DUPLICATE_style_0x7f1300ac">
+        <item name="android:colorBackground">@color/APKTOOL_DUPLICATE_color_0x7f06006e</item>
+        <item name="android:buttonBarButtonStyle">?APKTOOL_DUPLICATE_attr_0x7f040097</item>
+        <item name="android:timePickerDialogTheme">@style/APKTOOL_DUPLICATE_style_0x7f13033f</item>
+        <item name="android:datePickerDialogTheme">@style/APKTOOL_DUPLICATE_style_0x7f13033f</item>
+        <item name="android:contextPopupMenuStyle">@style/APKTOOL_DUPLICATE_style_0x7f1304b0</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040002">@style/APKTOOL_DUPLICATE_style_0x7f13033c</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040003">@dimen/APKTOOL_DUPLICATE_dimen_0x7f07033d</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040005">@style/APKTOOL_DUPLICATE_style_0x7f13045d</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040009">@style/APKTOOL_DUPLICATE_style_0x7f130333</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f04001c">@style/APKTOOL_DUPLICATE_style_0x7f13045e</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040020">@style/APKTOOL_DUPLICATE_style_0x7f1304b2</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f04002f">@style/APKTOOL_DUPLICATE_style_0x7f130340</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f04003d">@style/APKTOOL_DUPLICATE_style_0x7f130461</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f04007e">@style/APKTOOL_DUPLICATE_style_0x7f130473</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040086">@style/APKTOOL_DUPLICATE_style_0x7f13046a</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040087">@style/APKTOOL_DUPLICATE_style_0x7f13033b</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040097">@style/APKTOOL_DUPLICATE_style_0x7f130473</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0400b6">@style/APKTOOL_DUPLICATE_style_0x7f130487</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0400f3">?APKTOOL_DUPLICATE_attr_0x7f040121</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0400fd">@color/APKTOOL_DUPLICATE_color_0x7f06006f</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040118">@color/APKTOOL_DUPLICATE_color_0x7f060075</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f04011a">@color/APKTOOL_DUPLICATE_color_0x7f060076</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040207">@style/APKTOOL_DUPLICATE_style_0x7f13048c</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0402fa">@style/APKTOOL_DUPLICATE_style_0x7f1304b1</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f04030d">@style/APKTOOL_DUPLICATE_style_0x7f130344</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040316">@style/APKTOOL_DUPLICATE_style_0x7f13034c</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040320">@style/APKTOOL_DUPLICATE_style_0x7f130490</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040321">@style/APKTOOL_DUPLICATE_style_0x7f13034b</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040338">@style/APKTOOL_DUPLICATE_style_0x7f130352</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040381">@style/APKTOOL_DUPLICATE_style_0x7f1304ae</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0403ba">@style/APKTOOL_DUPLICATE_style_0x7f1304af</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0403e4">@style/APKTOOL_DUPLICATE_style_0x7f130488</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040443">@style/APKTOOL_DUPLICATE_style_0x7f130478</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040444">@style/APKTOOL_DUPLICATE_style_0x7f1304b6</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040445">@style/APKTOOL_DUPLICATE_style_0x7f1304b8</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040484">@style/APKTOOL_DUPLICATE_style_0x7f130489</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404a2">@style/APKTOOL_DUPLICATE_style_0x7f1304b9</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404c1">?APKTOOL_DUPLICATE_attr_0x7f0404cb</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404ca">?APKTOOL_DUPLICATE_attr_0x7f0404cb</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404d3">@style/APKTOOL_DUPLICATE_style_0x7f1304c1</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404d4">@style/APKTOOL_DUPLICATE_style_0x7f1304c3</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404d5">@style/APKTOOL_DUPLICATE_style_0x7f1304c0</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404d7">@style/APKTOOL_DUPLICATE_style_0x7f1304c5</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404d8">@style/APKTOOL_DUPLICATE_style_0x7f1304c7</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404d9">@style/APKTOOL_DUPLICATE_style_0x7f1304c4</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404da">@style/APKTOOL_DUPLICATE_style_0x7f1304c0</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040513">@style/APKTOOL_DUPLICATE_style_0x7f1304d3</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040542">com.google.android.material.theme.MaterialComponentsViewInflater</item>
+    </style>
+    <style name="APKTOOL_DUPLICATE_style_0x7f1300ad" parent="@style/APKTOOL_DUPLICATE_style_0x7f1300ae">
+        <item name="android:colorBackground">@color/APKTOOL_DUPLICATE_color_0x7f06006e</item>
+        <item name="android:contextPopupMenuStyle">@style/APKTOOL_DUPLICATE_style_0x7f1304b0</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040002">@style/APKTOOL_DUPLICATE_style_0x7f13033c</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040003">@dimen/APKTOOL_DUPLICATE_dimen_0x7f07033d</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040005">@style/APKTOOL_DUPLICATE_style_0x7f13045d</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040009">@style/APKTOOL_DUPLICATE_style_0x7f130333</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f04001c">@style/APKTOOL_DUPLICATE_style_0x7f13045e</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040020">@style/APKTOOL_DUPLICATE_style_0x7f1304b2</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f04002f">@style/APKTOOL_DUPLICATE_style_0x7f130340</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f04003d">@style/APKTOOL_DUPLICATE_style_0x7f130461</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f04007e">@style/APKTOOL_DUPLICATE_style_0x7f130473</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040086">@style/APKTOOL_DUPLICATE_style_0x7f13046a</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040097">@style/APKTOOL_DUPLICATE_style_0x7f130475</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0400b6">@style/APKTOOL_DUPLICATE_style_0x7f130487</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0400f3">?APKTOOL_DUPLICATE_attr_0x7f040121</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0400fd">@color/APKTOOL_DUPLICATE_color_0x7f06006f</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040118">@color/APKTOOL_DUPLICATE_color_0x7f060075</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f04011a">@color/APKTOOL_DUPLICATE_color_0x7f060076</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040121">@color/APKTOOL_DUPLICATE_color_0x7f060078</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040207">@style/APKTOOL_DUPLICATE_style_0x7f13048c</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0402fa">@style/APKTOOL_DUPLICATE_style_0x7f1304b1</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f04030d">@style/APKTOOL_DUPLICATE_style_0x7f130344</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040381">@style/APKTOOL_DUPLICATE_style_0x7f1304ae</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0403ba">@style/APKTOOL_DUPLICATE_style_0x7f1304af</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0403e4">@style/APKTOOL_DUPLICATE_style_0x7f130488</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040443">@style/APKTOOL_DUPLICATE_style_0x7f130478</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040444">@style/APKTOOL_DUPLICATE_style_0x7f1304b6</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040445">@style/APKTOOL_DUPLICATE_style_0x7f1304b8</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040484">@style/APKTOOL_DUPLICATE_style_0x7f130489</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404a2">@style/APKTOOL_DUPLICATE_style_0x7f1304b9</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404c1">?APKTOOL_DUPLICATE_attr_0x7f0404cb</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404ca">?APKTOOL_DUPLICATE_attr_0x7f0404cb</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404d3">@style/APKTOOL_DUPLICATE_style_0x7f1304c1</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404d4">@style/APKTOOL_DUPLICATE_style_0x7f1304c3</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404d5">@style/APKTOOL_DUPLICATE_style_0x7f1304c0</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404d7">@style/APKTOOL_DUPLICATE_style_0x7f1304c5</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404d8">@style/APKTOOL_DUPLICATE_style_0x7f1304c7</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404d9">@style/APKTOOL_DUPLICATE_style_0x7f1304c4</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404da">@style/APKTOOL_DUPLICATE_style_0x7f1304c0</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040513">@style/APKTOOL_DUPLICATE_style_0x7f1304d3</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040542">com.google.android.material.theme.MaterialComponentsViewInflater</item>
+    </style>
+    <style name="APKTOOL_DUPLICATE_style_0x7f1300af" parent="@style/APKTOOL_DUPLICATE_style_0x7f1300b0">
+        <item name="android:colorBackground">@color/APKTOOL_DUPLICATE_color_0x7f06007b</item>
+        <item name="android:buttonBarButtonStyle">?APKTOOL_DUPLICATE_attr_0x7f040097</item>
+        <item name="android:timePickerDialogTheme">@style/APKTOOL_DUPLICATE_style_0x7f13033f</item>
+        <item name="android:datePickerDialogTheme">@style/APKTOOL_DUPLICATE_style_0x7f13033f</item>
+        <item name="android:contextPopupMenuStyle">@style/APKTOOL_DUPLICATE_style_0x7f1304b0</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040002">@style/APKTOOL_DUPLICATE_style_0x7f130342</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040003">@dimen/APKTOOL_DUPLICATE_dimen_0x7f07033d</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040005">@style/APKTOOL_DUPLICATE_style_0x7f13048d</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f04001c">@style/APKTOOL_DUPLICATE_style_0x7f13045e</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040020">@style/APKTOOL_DUPLICATE_style_0x7f1304b2</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f04002f">@style/APKTOOL_DUPLICATE_style_0x7f130340</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f04003d">@style/APKTOOL_DUPLICATE_style_0x7f13045f</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f04007e">@style/APKTOOL_DUPLICATE_style_0x7f130473</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040086">@style/APKTOOL_DUPLICATE_style_0x7f13046a</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040087">@style/APKTOOL_DUPLICATE_style_0x7f13033b</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040097">@style/APKTOOL_DUPLICATE_style_0x7f130473</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0400b6">@style/APKTOOL_DUPLICATE_style_0x7f130487</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0400f3">?APKTOOL_DUPLICATE_attr_0x7f040121</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0400fd">@color/APKTOOL_DUPLICATE_color_0x7f06007c</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040118">@color/APKTOOL_DUPLICATE_color_0x7f060082</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f04011a">@color/APKTOOL_DUPLICATE_color_0x7f060083</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040207">@style/APKTOOL_DUPLICATE_style_0x7f13048c</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0402fa">@style/APKTOOL_DUPLICATE_style_0x7f1304b1</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f04030d">@style/APKTOOL_DUPLICATE_style_0x7f130344</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040316">@style/APKTOOL_DUPLICATE_style_0x7f13034c</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040320">@style/APKTOOL_DUPLICATE_style_0x7f130490</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040321">@style/APKTOOL_DUPLICATE_style_0x7f13034b</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040338">@style/APKTOOL_DUPLICATE_style_0x7f130352</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040381">@style/APKTOOL_DUPLICATE_style_0x7f1304ae</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0403ba">@style/APKTOOL_DUPLICATE_style_0x7f1304af</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0403e4">@style/APKTOOL_DUPLICATE_style_0x7f130488</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040443">@style/APKTOOL_DUPLICATE_style_0x7f130478</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040444">@style/APKTOOL_DUPLICATE_style_0x7f1304b6</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040445">@style/APKTOOL_DUPLICATE_style_0x7f1304b8</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040484">@style/APKTOOL_DUPLICATE_style_0x7f130489</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404a2">@style/APKTOOL_DUPLICATE_style_0x7f1304b9</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404c1">?APKTOOL_DUPLICATE_attr_0x7f0404cb</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404ca">?APKTOOL_DUPLICATE_attr_0x7f0404cb</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404d3">@style/APKTOOL_DUPLICATE_style_0x7f1304c1</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404d4">@style/APKTOOL_DUPLICATE_style_0x7f1304c3</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404d5">@style/APKTOOL_DUPLICATE_style_0x7f1304c0</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404d7">@style/APKTOOL_DUPLICATE_style_0x7f1304c5</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404d8">@style/APKTOOL_DUPLICATE_style_0x7f1304c7</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404d9">@style/APKTOOL_DUPLICATE_style_0x7f1304c4</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404da">@style/APKTOOL_DUPLICATE_style_0x7f1304c0</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040513">@style/APKTOOL_DUPLICATE_style_0x7f1304d3</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040542">com.google.android.material.theme.MaterialComponentsViewInflater</item>
+    </style>
+    <style name="APKTOOL_DUPLICATE_style_0x7f1300b2" parent="@style/APKTOOL_DUPLICATE_style_0x7f1300b3">
+        <item name="android:colorBackground">@color/APKTOOL_DUPLICATE_color_0x7f06007b</item>
+        <item name="android:contextPopupMenuStyle">@style/APKTOOL_DUPLICATE_style_0x7f1304b0</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040002">@style/APKTOOL_DUPLICATE_style_0x7f130342</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040003">@dimen/APKTOOL_DUPLICATE_dimen_0x7f07033d</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040005">@style/APKTOOL_DUPLICATE_style_0x7f13048d</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f04001c">@style/APKTOOL_DUPLICATE_style_0x7f13045e</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040020">@style/APKTOOL_DUPLICATE_style_0x7f1304b2</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f04002f">@style/APKTOOL_DUPLICATE_style_0x7f130340</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f04003d">@style/APKTOOL_DUPLICATE_style_0x7f13045f</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f04007e">@style/APKTOOL_DUPLICATE_style_0x7f130473</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040086">@style/APKTOOL_DUPLICATE_style_0x7f13046a</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040097">@style/APKTOOL_DUPLICATE_style_0x7f130475</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0400b6">@style/APKTOOL_DUPLICATE_style_0x7f130487</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0400f3">?APKTOOL_DUPLICATE_attr_0x7f040121</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0400fd">@color/APKTOOL_DUPLICATE_color_0x7f06007c</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040118">@color/APKTOOL_DUPLICATE_color_0x7f060082</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f04011a">@color/APKTOOL_DUPLICATE_color_0x7f060083</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040121">@color/APKTOOL_DUPLICATE_color_0x7f060085</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040207">@style/APKTOOL_DUPLICATE_style_0x7f13048c</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0402fa">@style/APKTOOL_DUPLICATE_style_0x7f1304b1</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f04030d">@style/APKTOOL_DUPLICATE_style_0x7f130344</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040381">@style/APKTOOL_DUPLICATE_style_0x7f1304ae</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0403ba">@style/APKTOOL_DUPLICATE_style_0x7f1304af</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0403e4">@style/APKTOOL_DUPLICATE_style_0x7f130488</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040443">@style/APKTOOL_DUPLICATE_style_0x7f130478</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040444">@style/APKTOOL_DUPLICATE_style_0x7f1304b6</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040445">@style/APKTOOL_DUPLICATE_style_0x7f1304b8</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040484">@style/APKTOOL_DUPLICATE_style_0x7f130489</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404a2">@style/APKTOOL_DUPLICATE_style_0x7f1304b9</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404c1">?APKTOOL_DUPLICATE_attr_0x7f0404cb</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404ca">?APKTOOL_DUPLICATE_attr_0x7f0404cb</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404d3">@style/APKTOOL_DUPLICATE_style_0x7f1304c1</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404d4">@style/APKTOOL_DUPLICATE_style_0x7f1304c3</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404d5">@style/APKTOOL_DUPLICATE_style_0x7f1304c0</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404d7">@style/APKTOOL_DUPLICATE_style_0x7f1304c5</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404d8">@style/APKTOOL_DUPLICATE_style_0x7f1304c7</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404d9">@style/APKTOOL_DUPLICATE_style_0x7f1304c4</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0404da">@style/APKTOOL_DUPLICATE_style_0x7f1304c0</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040513">@style/APKTOOL_DUPLICATE_style_0x7f1304d3</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040542">com.google.android.material.theme.MaterialComponentsViewInflater</item>
+    </style>
+    <style name="APKTOOL_DUPLICATE_style_0x7f130232" parent="@style/APKTOOL_DUPLICATE_style_0x7f130231" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f130235" parent="@style/APKTOOL_DUPLICATE_style_0x7f130230" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f130237" parent="@style/APKTOOL_DUPLICATE_style_0x7f130236" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f130239" parent="@style/APKTOOL_DUPLICATE_style_0x7f130238" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1300cb" parent="@style/APKTOOL_DUPLICATE_style_0x7f1300a3">
+        <item name="android:contextPopupMenuStyle">@style/APKTOOL_DUPLICATE_style_0x7f130432</item>
+    </style>
+    <style name="APKTOOL_DUPLICATE_style_0x7f1300cc" parent="@style/APKTOOL_DUPLICATE_style_0x7f1300a5">
+        <item name="android:contextPopupMenuStyle">@style/APKTOOL_DUPLICATE_style_0x7f130432</item>
+    </style>
+    <style name="APKTOOL_DUPLICATE_style_0x7f1300cd" parent="@style/APKTOOL_DUPLICATE_style_0x7f1300a7">
+        <item name="android:contextPopupMenuStyle">@style/APKTOOL_DUPLICATE_style_0x7f130432</item>
+    </style>
+    <style name="APKTOOL_DUPLICATE_style_0x7f1300ce" parent="@style/APKTOOL_DUPLICATE_style_0x7f1300a9">
+        <item name="android:contextPopupMenuStyle">@style/APKTOOL_DUPLICATE_style_0x7f130432</item>
+    </style>
+</resources>

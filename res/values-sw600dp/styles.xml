@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="APKTOOL_DUPLICATE_style_0x7f1303ac" parent="@style/APKTOOL_DUPLICATE_style_0x7f130116">
+        <item name="APKTOOL_DUPLICATE_attr_0x7f04048b">APKTOOL_DUPLICATE_id_0x7f0a00bd</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040498">APKTOOL_DUPLICATE_id_0x7f0a01ca</item>
+    </style>
+</resources>

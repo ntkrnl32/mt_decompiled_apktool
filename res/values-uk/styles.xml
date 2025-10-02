@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="APKTOOL_DUPLICATE_style_0x7f130023" parent="@style/APKTOOL_DUPLICATE_style_0x7f130047">
+        <item name="android:textSize">15.0sp</item>
+    </style>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="APKTOOL_DUPLICATE_style_0x7f130139" parent="@style/APKTOOL_DUPLICATE_style_0x7f130285">
+        <item name="android:navigationBarColor">@color/APKTOOL_DUPLICATE_color_0x7f060356</item>
+        <item name="android:windowLightNavigationBar">@bool/APKTOOL_DUPLICATE_bool_0x7f050004</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>

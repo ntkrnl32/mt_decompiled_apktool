@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="MT_Protector">
+        <item quantity="other">Mənbə fayllarını silin</item>
+        <item quantity="one">Mənbə faylını silin</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110001">
+        <item quantity="other">Mənbə fayllarını sıxıldıqdan sonra silin</item>
+        <item quantity="one">Sıxıldıqdan sonra mənbə faylını silin</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110002">
+        <item quantity="other">Mənbə fayllarını çıxardıqdan sonra silin</item>
+        <item quantity="one">Mənbə faylını çıxardıqdan sonra silin</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110003">
+        <item quantity="other">%d saniyə irəli çəkin</item>
+        <item quantity="one">%d saniyə irəli çəkin</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110004">
+        <item quantity="other">%d saniyə geri çəkin</item>
+        <item quantity="one">%d saniyə geri çəkin</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110005">
+        <item quantity="other">Fayllar: %d</item>
+        <item quantity="one">Fayl: %d</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110006">
+        <item quantity="other">Qovluqlar: %d</item>
+        <item quantity="one">Qovluq: %d</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110007">
+        <item quantity="other">%d yeni bildiriş</item>
+        <item quantity="one">%d yeni bildiriş</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110008">
+        <item quantity="other">%d gün əvvəl</item>
+        <item quantity="one">%d gün əvvəl</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110009">
+        <item quantity="other">%d saat əvvəl</item>
+        <item quantity="one">%d saat əvvəl</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f11000a">
+        <item quantity="other">%d dəqiqə əvvəl</item>
+        <item quantity="one">%d dəqiqə əvvəl</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f11000b">
+        <item quantity="other">%d saniyə əvvəl</item>
+        <item quantity="one">%d saniyə əvvəl</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f11000c">
+        <item quantity="other">%d Digər interfeyslər</item>
+        <item quantity="one">%d Digər interfeys</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f11000d">
+        <item quantity="other">%d Tərcümə interfeysləri</item>
+        <item quantity="one">%d Tərcümə interfeysi</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f11000e">
+        <item quantity="other">%d fayllarına bölün</item>
+        <item quantity="one">%d faylına bölün</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f11000f">
+        <item quantity="other">%d tapşırıqlar icra olunur</item>
+        <item quantity="one">%d tapşırıq icra olunur</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110010">
+        <item quantity="other">%d sessiyalar</item>
+        <item quantity="one">%d sessiya</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110011">
+        <item quantity="other">VIP expires in %d days</item>
+        <item quantity="one">VIP expires in %d day</item>
+    </plurals>
+</resources>

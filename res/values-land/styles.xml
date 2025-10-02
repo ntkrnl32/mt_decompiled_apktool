@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="APKTOOL_DUPLICATE_style_0x7f1303ac" parent="@style/APKTOOL_DUPLICATE_style_0x7f130116">
+        <item name="APKTOOL_DUPLICATE_attr_0x7f04048b">APKTOOL_DUPLICATE_id_0x7f0a00bd</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f040498">APKTOOL_DUPLICATE_id_0x7f0a01ca</item>
+    </style>
+    <style name="APKTOOL_DUPLICATE_style_0x7f13049d" parent="@style/APKTOOL_DUPLICATE_style_0x7f13039e">
+        <item name="android:textAppearance">?APKTOOL_DUPLICATE_attr_0x7f0404ba</item>
+        <item name="android:textColor">?APKTOOL_DUPLICATE_attr_0x7f040106</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:layout_gravity">start|top</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:maxLines">@integer/APKTOOL_DUPLICATE_integer_0x7f0b0033</item>
+    </style>
+    <style name="APKTOOL_DUPLICATE_style_0x7f1304a0" parent="@style/APKTOOL_DUPLICATE_style_0x7f13012e">
+        <item name="android:layout_gravity">start|bottom</item>
+    </style>
+</resources>

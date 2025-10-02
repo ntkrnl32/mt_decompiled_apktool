@@ -1,0 +1,686 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="color" name="MT_Protector">۫᩷ۚ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060001">۟ۖܳ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060002">ۚ۠ۢ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060003">᩺۫֫.xml</item>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060005">#ff000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060006">#ffffffff</color>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060007">֨᩻ܳ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060008">ۙۚܺ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060009">ܳܿۨ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06000a">֫ۖۢ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06000b">ۤᩴ᩺.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06000c">ۘۚ᩷.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06000d">᩸ۙܶ.xml</item>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06000e">#ff7fa87f</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06000f">@android:color/black</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060010">@android:color/black</color>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060011">ۡۢۨ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060012">ۛۗۨ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060013">۬᩶ܶ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060014">ۡۛᩴ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060015">ܳۢ۫.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060016">ۧۗܶ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060017">ۘۗ۬.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060018">ۨۖ᩺.xml</item>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060019">@color/APKTOOL_DUPLICATE_color_0x7f06001a</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06001a">#ff42a5f5</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06001b">@color/APKTOOL_DUPLICATE_color_0x7f06001c</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06001c">#ff1e88e5</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06001d">@color/APKTOOL_DUPLICATE_color_0x7f06001e</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06001e">#fff4ac05</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06001f">@color/APKTOOL_DUPLICATE_color_0x7f06027f</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060020">@color/APKTOOL_DUPLICATE_color_0x7f060280</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060021">@color/APKTOOL_DUPLICATE_color_0x7f060022</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060022">#ff000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060023">@color/APKTOOL_DUPLICATE_color_0x7f060024</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060024">#ff000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060025">@color/APKTOOL_DUPLICATE_color_0x7f060026</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060026">#ff000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060027">@color/APKTOOL_DUPLICATE_color_0x7f060028</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060028">#ffc0ca33</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060029">@color/APKTOOL_DUPLICATE_color_0x7f06002a</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06002a">#ffe8799d</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06002b">@color/APKTOOL_DUPLICATE_color_0x7f06002c</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06002c">#ff00bf9f</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06002d">@color/APKTOOL_DUPLICATE_color_0x7f06002e</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06002e">#ffffb300</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06002f">#1f000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060030">#8a000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060031">@color/APKTOOL_DUPLICATE_color_0x7f0602cf</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060032">@android:color/white</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060033">@color/APKTOOL_DUPLICATE_color_0x7f0602d0</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060034">@color/APKTOOL_DUPLICATE_color_0x7f0602cd</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060035">#fff0f0f0</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060036">#ffd0d0d0</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060037">#ff909090</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060038">#fffafafa</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060039">#80ffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06003a">#80000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06003b">@color/APKTOOL_DUPLICATE_color_0x7f06003e</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06003c">@color/APKTOOL_DUPLICATE_color_0x7f06003d</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06003d">@android:color/white</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06003e">@android:color/black</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06003f">#ff5a595b</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060040">#ffd6d7d7</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060041">#ff1d873b</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060042">#ffd93025</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060043">#ff424242</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060044">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060045">#03000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060046">#37000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060047">#33aaaaaa</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060048">#ff999999</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060049">#ff03a9f4</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06004a">#ffaeaeb4</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06004b">#fff70000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06004c">#ffe61f1f</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06004d">#fff1a039</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06004e">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06004f">#22000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060050">#ffbbbbbb</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060051">#99000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060052">#ffefeff0</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060053">#ffe0e0e0</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060054">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060055">#00000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060056">#ffff0000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060057">#ffd1e6f3</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060058">#ffe2e2e2</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060059">#fffbdbda</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06005a">#fff9e5d3</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06005b">#ff58a4d2</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06005c">#ff7a7a7a</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06005d">#ffda6360</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06005e">#ffe89c61</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06005f">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060060">#ff000000</color>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060061">ܽۘܺ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060062">᩵᩸ܳ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060063">ܰ᩶֡.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060064">ۧ۟ᩴ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060065">۟۠᩺.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060066">ܶ᩹ۤ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060067">᩶ۚ᩵.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060068">ۡܳ۬.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060069">᩹ܳۢ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06006a">᩶ۢܺ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06006b">᩶ۢᩳ.xml</item>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06006c">#14000000</color>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06006d">ᩳ۫֡.xml</item>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06006e">#ff121212</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06006f">#ffcf6679</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060070">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060071">#ff000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060072">#ff000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060073">#ff000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060074">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060075">#ffba86fc</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060076">#ff000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060077">#ff3700b3</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060078">#ff03dac6</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060079">#ff03dac6</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06007a">#ff121212</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06007b">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06007c">#ffb00020</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06007d">#ff000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06007e">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06007f">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060080">#ff000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060081">#ff000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060082">#ff6200ee</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060083">#ff3700b3</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060084">#ff3700b3</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060085">#ff03dac6</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060086">#ff018786</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060087">#ffffffff</color>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060088">᩵ۧᩴ.xml</item>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060089">@android:color/transparent</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06008a">#14000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06008b">#44000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06008c">#0a000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06008d">#0f000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06008e">#1affffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06008f">#2effffff</color>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060090">ۢۙۘ.xml</item>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060091">#ff323232</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060092">#80bebebe</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060093">#80323232</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060094">#ffbebebe</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060095">#ff323232</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060096">#ffff7043</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060097">#ffff5722</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060098">#98000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060099">#b3000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06009a">#b0000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06009b">#fff4f3f0</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06009c">#80808080</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06009d">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06009e">#b3ffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06009f">#ee000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600a0">@android:color/white</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600a1">@android:color/black</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600a2">#6680cbc4</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600a3">#66009688</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600a4">#fff7f9fc</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600a5">#ff2c2d2e</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600a6">#ff40ad3e</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600a7">#ff81aa62</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600a8">#ffd9a342</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600a9">#ffb49453</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600aa">#ffe53935</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600ab">#ffc46459</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600ac">#ff5e819e</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600ad">#ff548dc4</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600ae">#ff795548</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600af">#ffa26e5b</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600b0">#ff777777</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600b1">#ff777777</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600b2">#ff5f9ea0</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600b3">#ff5e9e9f</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600b4">#ff607d8b</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600b5">#ff607d8d</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600b6">#ff3f51b5</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600b7">#ff8574be</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600b8">#ff2083bd</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600b9">#ff58a4d2</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600ba">#ff39a1a2</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600bb">#ff57aaaa</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600bc">#ffd81e06</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600bd">#ffda6360</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600be">#ff33a597</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600bf">#ff79b1a0</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600c0">#ffd65d55</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600c1">#ffe88461</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600c2">#ff3860af</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600c3">#ff587dc8</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600c4">#fffb8c00</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600c5">#ffcc9752</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600c6">#ff6d9b00</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0600c7">#ff81a12e</color>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600c8">֡֫۬.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600c9">᩶ܶܳ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600ca">᩺᩵۫.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600cb">۫֫ۚ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600cc">ۙۧܰ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600cd">ۜ᩶᩵.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600ce">ۛᩴۤ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600cf">ۙܰ۬.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600d0">ۚۨۡ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600d1">ۤᩳܰ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600d2">᩻ۘۡ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600d3">۫ܳܿ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600d4">۠ܳ᩻.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600d5">ۡ۟۠.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600d6">ᩳᩳܿ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600d7">۫۠ۜ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600d8">֫ۖۡ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600d9">ܰᩴۘ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600da">ᩴܶᩴ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600db">ۢ᩸ܺ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600dc">֨ۡᩴ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600dd">᩸ۙ۠.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600de">ܳܶܽ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600df">ۢۙܳ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600e0">᩷֨ۤ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600e1">۫ۙ᩵.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600e2">ۗۜ֡.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600e3">ۛܽܺ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600ee">ۧ۫ۧ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600ef">ۙۗܿ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600f0">᩶۫ۢ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600f1">ۢۜᩴ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600f2">ۤ᩸ۡ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600f3">۬۟ۡ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600f4">ܳܰۗ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600f5">֨ۚ᩶.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600f6">᩷ۧۖ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600f7">᩵ۜ᩸.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600f8">ۧ۠ܶ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600f9">ܶ᩷᩵.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600fa">ۤۨۛ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600fb">ۗ֨ᩴ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600fc">ۖܰ۬.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600fd">᩶֡֫.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600fe">۬ۗۖ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0600ff">ۖ۬ᩳ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060100">ۨܰۘ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060101">֨ܽ᩶.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060102">᩹ܰ᩶.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060103">ܰۛۢ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060104">ᩳܺܿ.xml</item>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060105">#ff000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06015d">#ff000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06015e">#ff410e0b</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06015f">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060160">#ff601410</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060161">#ff8c1d18</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060162">#ffb3261e</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060163">#ffdc362e</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060164">#ffe46962</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060165">#ffec928e</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060166">#fff2b8b5</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060167">#fff9dedc</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060168">#fffceeee</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060169">#fffffbf9</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06016a">#ff000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06016b">#ff1d1b20</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06016c">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06016d">#ff211f26</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06016e">#ff2b2930</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06016f">#ff322f35</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060170">#ff36343b</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060171">#ff3b383e</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060172">#ff48464c</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060173">#ff0f0d13</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060174">#ff605d64</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060175">#ff79767d</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060176">#ff141218</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060177">#ff938f96</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060178">#ffaea9b1</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060179">#ffcac5cd</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06017a">#ffded8e1</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06017b">#ffe6e0e9</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06017c">#ffece6f0</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06017d">#fff3edf7</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06017e">#fff5eff7</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06017f">#fff7f2fa</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060180">#fffef7ff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060181">#fffffbff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060182">#ff000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060183">#ff1d1a22</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060184">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060185">#ff322f37</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060186">#ff49454f</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060187">#ff605d66</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060188">#ff79747e</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060189">#ff938f99</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06018a">#ffaea9b4</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06018b">#ffcac4d0</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06018c">#ffe7e0ec</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06018d">#fff5eefa</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06018e">#fffffbfe</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06018f">#ff000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060190">#ff21005d</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060191">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060192">#ff381e72</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060193">#ff4f378b</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060194">#ff6750a4</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060195">#ff7f67be</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060196">#ff9a82db</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060197">#ffb69df8</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060198">#ffd0bcff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060199">#ffeaddff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06019a">#fff6edff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06019b">#fffffbfe</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06019c">#ff000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06019d">#ff1d192b</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06019e">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06019f">#ff332d41</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601a0">#ff4a4458</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601a1">#ff625b71</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601a2">#ff7a7289</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601a3">#ff958da5</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601a4">#ffb0a7c0</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601a5">#ffccc2dc</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601a6">#ffe8def8</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601a7">#fff6edff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601a8">#fffffbfe</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601a9">#ff000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601aa">#ff31111d</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601ab">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601ac">#ff492532</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601ad">#ff633b48</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601ae">#ff7d5260</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601af">#ff986977</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601b0">#ffb58392</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601b1">#ffd29dac</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601b2">#ffefb8c8</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601b3">#ffffd8e4</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601b4">#ffffecf1</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601b5">#fffffbfa</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601b6">#ffffffff</color>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0601b7">֫ۗܳ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0601b8">᩵ܺ᩹.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0601b9">᩷ۜܳ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0601ba">ۨ۫ۨ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0601bb">᩹ܳۧ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0601bc">֡ᩳܳ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0601bd">ܳۤ᩻.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0601be">᩷۫ۗ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0601bf">ۛ᩶ܰ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0601c0">ۢ᩶᩺.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0601c1">ᩳۙۡ.xml</item>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601c2">@color/APKTOOL_DUPLICATE_color_0x7f060176</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601c3">@color/APKTOOL_DUPLICATE_color_0x7f060166</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601c4">@color/APKTOOL_DUPLICATE_color_0x7f060161</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601c5">@color/APKTOOL_DUPLICATE_color_0x7f06016f</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601c6">@color/APKTOOL_DUPLICATE_color_0x7f060194</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601c7">@color/APKTOOL_DUPLICATE_color_0x7f06017b</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601c8">@color/APKTOOL_DUPLICATE_color_0x7f06017b</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601c9">@color/APKTOOL_DUPLICATE_color_0x7f060160</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601ca">@color/APKTOOL_DUPLICATE_color_0x7f060167</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601cb">@color/APKTOOL_DUPLICATE_color_0x7f060192</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601cc">@color/APKTOOL_DUPLICATE_color_0x7f060199</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601cd">@color/APKTOOL_DUPLICATE_color_0x7f06019f</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601ce">@color/APKTOOL_DUPLICATE_color_0x7f0601a6</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601cf">@color/APKTOOL_DUPLICATE_color_0x7f06017b</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601d0">@color/APKTOOL_DUPLICATE_color_0x7f06018b</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601d1">@color/APKTOOL_DUPLICATE_color_0x7f0601ac</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601d2">@color/APKTOOL_DUPLICATE_color_0x7f0601b3</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601d3">@color/APKTOOL_DUPLICATE_color_0x7f060189</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601d4">@color/APKTOOL_DUPLICATE_color_0x7f060186</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601d5">@color/APKTOOL_DUPLICATE_color_0x7f060198</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601d6">@color/APKTOOL_DUPLICATE_color_0x7f060193</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601d7">@color/APKTOOL_DUPLICATE_color_0x7f0601a5</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601d8">@color/APKTOOL_DUPLICATE_color_0x7f0601a0</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601d9">@color/APKTOOL_DUPLICATE_color_0x7f060176</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601da">@color/APKTOOL_DUPLICATE_color_0x7f060171</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601db">@color/APKTOOL_DUPLICATE_color_0x7f06016d</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601dc">@color/APKTOOL_DUPLICATE_color_0x7f06016e</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601dd">@color/APKTOOL_DUPLICATE_color_0x7f060170</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601de">@color/APKTOOL_DUPLICATE_color_0x7f06016b</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601df">@color/APKTOOL_DUPLICATE_color_0x7f060173</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601e0">@color/APKTOOL_DUPLICATE_color_0x7f060176</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601e1">@color/APKTOOL_DUPLICATE_color_0x7f060186</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601e2">@color/APKTOOL_DUPLICATE_color_0x7f0601b2</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0601e3">@color/APKTOOL_DUPLICATE_color_0x7f0601ad</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060234">@color/APKTOOL_DUPLICATE_color_0x7f060180</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060235">@color/APKTOOL_DUPLICATE_color_0x7f060162</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060236">@color/APKTOOL_DUPLICATE_color_0x7f060167</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060237">@color/APKTOOL_DUPLICATE_color_0x7f06017e</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060238">@color/APKTOOL_DUPLICATE_color_0x7f060198</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060239">@color/APKTOOL_DUPLICATE_color_0x7f06016f</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06023a">@color/APKTOOL_DUPLICATE_color_0x7f06016b</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06023b">@color/APKTOOL_DUPLICATE_color_0x7f06015f</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06023c">@color/APKTOOL_DUPLICATE_color_0x7f06015e</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06023d">@color/APKTOOL_DUPLICATE_color_0x7f060191</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06023e">@color/APKTOOL_DUPLICATE_color_0x7f060190</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06023f">@color/APKTOOL_DUPLICATE_color_0x7f06019e</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060240">@color/APKTOOL_DUPLICATE_color_0x7f06019d</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060241">@color/APKTOOL_DUPLICATE_color_0x7f06016b</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060242">@color/APKTOOL_DUPLICATE_color_0x7f060186</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060243">@color/APKTOOL_DUPLICATE_color_0x7f0601ab</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060244">@color/APKTOOL_DUPLICATE_color_0x7f0601aa</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060245">@color/APKTOOL_DUPLICATE_color_0x7f060188</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060246">@color/APKTOOL_DUPLICATE_color_0x7f06018b</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060247">@color/APKTOOL_DUPLICATE_color_0x7f060194</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060248">@color/APKTOOL_DUPLICATE_color_0x7f060199</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060249">@color/APKTOOL_DUPLICATE_color_0x7f0601a1</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06024a">@color/APKTOOL_DUPLICATE_color_0x7f0601a6</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06024b">@color/APKTOOL_DUPLICATE_color_0x7f060180</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06024c">@color/APKTOOL_DUPLICATE_color_0x7f060180</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06024d">@color/APKTOOL_DUPLICATE_color_0x7f06017d</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06024e">@color/APKTOOL_DUPLICATE_color_0x7f06017c</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06024f">@color/APKTOOL_DUPLICATE_color_0x7f06017b</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060250">@color/APKTOOL_DUPLICATE_color_0x7f06017f</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060251">@color/APKTOOL_DUPLICATE_color_0x7f06016c</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060252">@color/APKTOOL_DUPLICATE_color_0x7f06017a</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060253">@color/APKTOOL_DUPLICATE_color_0x7f06018c</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060254">@color/APKTOOL_DUPLICATE_color_0x7f0601ae</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060255">@color/APKTOOL_DUPLICATE_color_0x7f0601b3</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060256">@color/APKTOOL_DUPLICATE_color_0x7f060190</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060257">@color/APKTOOL_DUPLICATE_color_0x7f060193</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060258">@color/APKTOOL_DUPLICATE_color_0x7f06019d</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060259">@color/APKTOOL_DUPLICATE_color_0x7f0601a0</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06025a">@color/APKTOOL_DUPLICATE_color_0x7f0601aa</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06025b">@color/APKTOOL_DUPLICATE_color_0x7f0601ad</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06025c">@color/APKTOOL_DUPLICATE_color_0x7f060199</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06025d">@color/APKTOOL_DUPLICATE_color_0x7f060198</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06025e">@color/APKTOOL_DUPLICATE_color_0x7f0601a6</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06025f">@color/APKTOOL_DUPLICATE_color_0x7f0601a5</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060260">@color/APKTOOL_DUPLICATE_color_0x7f0601b3</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060261">@color/APKTOOL_DUPLICATE_color_0x7f0601b2</color>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060262">֫ۛᩴ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060263">ᩴᩴ᩶.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060264">ܿ᩺ܳ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060265">ۛᩴ᩻.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060266">᩵ۙۨ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060267">ۙ֫ۙ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060268">ۖۗ᩺.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060269">۬ܺᩴ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06026a">᩷ۚ᩻.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06026b">᩻֨᩻.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06026c">᩷ܳۚ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06026d">ۜۨᩴ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06026e">۬֫ܺ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06026f">۟۬۟.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060270">֨ۙۨ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060271">ۙۛ֫.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060272">ܳۢᩳ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060273">ܿۙ᩶.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060274">ܳ۫ۖ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060275">ۢ᩸ܳ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060276">ᩳ᩸ۛ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060277">ۨ۠ܶ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060278">۟ۗ۬.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060279">۠۬᩷.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06027a">ۙ᩺ܺ.xml</item>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06027b">#ff37474f</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06027c">#ff263238</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06027d">#ff21272b</color>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06027e">֡ܺۗ.xml</item>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06027f">#ff80cbc4</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060280">#ff008577</color>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060281">ۗ֨֨.xml</item>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602cb">#fff5f5f5</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602cc">#ffe0e0e0</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602cd">#fffafafa</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602ce">#ff757575</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602cf">#ff424242</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602d0">#ff303030</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602d1">#ff212121</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602d2">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602d3">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602d4">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602d5">#ffffffff</color>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0602d6">ۧܰ᩷.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0602d7">ܰᩳܰ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0602d8">ᩳ᩵ۛ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0602d9">۫ۤ۬.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0602da">᩸ۖۚ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0602db">᩻ۖ᩷.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0602dc">ۨ۬ۛ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0602dd">ܶ᩷᩺.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0602de">۫ܰۢ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0602df">۠ۛۢ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0602e0">ᩴᩳ᩸.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0602e1">ᩳۡᩴ.xml</item>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602e2">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602e3">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602e4">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602e5">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602e6">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602e7">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602e8">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602e9">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602ea">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602eb">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602ec">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602ed">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602ee">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602ef">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602f0">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602f1">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602f2">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602f3">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602f4">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602f5">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602f6">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602f7">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602f8">#ffffffff</color>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0602f9">᩸ۧܿ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0602fa">۟ۡܿ.xml</item>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602fb">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602fc">#ffffffff</color>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0602fd">ܺ᩺᩷.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f0602fe">ܳܰ᩹.xml</item>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0602ff">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060300">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060301">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060302">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060303">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060304">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060305">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060306">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060307">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060308">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060309">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06030a">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06030b">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06030c">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06030d">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06030e">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06030f">#ffffffff</color>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060310">۟ۧۛ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060311">۠֨ܰ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060312">ܿۨۖ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060313">᩷ܶۧ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060314">᩷ۗ᩷.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060315">᩷֫᩹.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060316">ܿ۫۬.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060317">۬ܺ֡.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060318">ۨۗܿ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060319">᩶ܶܶ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06031a">ۙ۬ۧ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06031b">ܽܺۡ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06031c">ۨۘۘ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06031d">۬ܰᩴ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06031e">᩻ۢܽ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06031f">᩹ۢ᩵.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060320">ۙۨۤ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060321">ۖᩴܶ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060322">ܶۗ۠.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060323">ۤ᩻۟.xml</item>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060324">#61000000</color>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060325">ۚ᩵ۘ.xml</item>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060326">#00ffffff</color>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060327">ܿۢ֨.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060328">ۨ᩶ܿ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060329">᩹֡ܶ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06032a">᩹ᩴ۬.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06032b">֫᩹֫.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06032c">᩸᩶۟.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06032d">ܰ᩹۟.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06032e">ۛ֫ۗ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06032f">ܺۖܺ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060330">ܿ֨ۚ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060331">᩻֡ᩳ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060332">ۚ֫۬.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060333">ۗ᩵᩻.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060334">ۘ֨ۧ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060335">ۨ۬᩶.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060336">ۛ᩸᩸.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060337">ۙۖ֡.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060338">ܶۢ᩷.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060339">᩻ۙۧ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06033a">ۚۙۢ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06033b">֫ۜ۠.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06033c">᩷ܰ᩵.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06033d">ᩳ᩸ۤ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06033e">ܺ֫ۢ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06033f">֨ۢ۫.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060340">ᩴۜᩴ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060341">᩹ܳ᩵.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060342">ܳ֡᩶.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060343">ۛ۠ܶ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060344">ܶܽۛ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060345">ۧۖᩳ.xml</item>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060346">#52000000</color>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060347">ܰ۠᩶.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060348">۟ܳܿ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060349">ܺ۬ۛ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06034a">᩸᩸ۨ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06034b">ܶ᩶ۛ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06034c">֡᩵ܶ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06034d">ܺᩳۘ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06034e">ۨܶ֫.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f06034f">ܺ۠᩹.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060350">۫۫֫.xml</item>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060351">#6b000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060352">#1f000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060353">#0a000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060354">#00000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060355">#de000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060356">#fffafafa</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060357">@color/APKTOOL_DUPLICATE_color_0x7f060030</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060358">#ff9e9e9e</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060359">#ff424242</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06035a">#ff008577</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06035b">@color/APKTOOL_DUPLICATE_color_0x7f06035c</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06035c">#ff000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06035d">@color/APKTOOL_DUPLICATE_color_0x7f06035e</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06035e">#ff039be5</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06035f">@android:color/black</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060360">@color/APKTOOL_DUPLICATE_color_0x7f0602ce</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060361">@color/APKTOOL_DUPLICATE_color_0x7f060362</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060362">#ffe9967a</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060363">@color/APKTOOL_DUPLICATE_color_0x7f060364</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060364">#ff43a047</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060365">@color/APKTOOL_DUPLICATE_color_0x7f060366</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060366">#ff303030</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060367">@color/APKTOOL_DUPLICATE_color_0x7f060368</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060368">#ff1e88e5</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060369">@color/APKTOOL_DUPLICATE_color_0x7f06036a</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06036a">#ff8ec158</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06036b">@color/APKTOOL_DUPLICATE_color_0x7f06036e</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06036c">#ffc7e8f6</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06036d">#ff056894</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06036e">#ffe1f5fe</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06036f">@color/APKTOOL_DUPLICATE_color_0x7f060372</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060370">#ffe2e2e1</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060371">#ff4b4b4b</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060372">#ffececec</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060373">@color/APKTOOL_DUPLICATE_color_0x7f060376</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060374">#ffefe0de</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060375">#ffa07e79</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060376">#fffaeeec</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060377">@color/APKTOOL_DUPLICATE_color_0x7f0602d1</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060378">@color/APKTOOL_DUPLICATE_color_0x7f0602cb</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060379">@color/APKTOOL_DUPLICATE_color_0x7f06037a</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06037a">#ff000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06037b">@color/APKTOOL_DUPLICATE_color_0x7f06037c</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06037c">#ff000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06037d">@color/APKTOOL_DUPLICATE_color_0x7f06037e</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06037e">#ff000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06037f">@color/APKTOOL_DUPLICATE_color_0x7f060380</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060380">#fff18701</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060381">@color/APKTOOL_DUPLICATE_color_0x7f060382</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060382">#ffed7099</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060383">@color/APKTOOL_DUPLICATE_color_0x7f060384</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060384">#ff6e57b0</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060385">@color/APKTOOL_DUPLICATE_color_0x7f060386</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060386">#ff3949ab</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060387">@color/APKTOOL_DUPLICATE_color_0x7f060388</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060388">#ff00897b</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060389">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06038a">#de000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06038b">#4dffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06038c">#39000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06038d">#33ffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06038e">#1f000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06038f">#b3ffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060390">#8a000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060391">#36ffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060392">#24000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060393">#f0eeeeee</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060394">#ff505050</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060395">#ff616161</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060396">#ffbdbdbd</color>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060397">ۧۚۜ.xml</item>
+    <item type="color" name="APKTOOL_DUPLICATE_color_0x7f060398">ۗۡۗ.xml</item>
+    <color name="APKTOOL_DUPLICATE_color_0x7f060399">#ffbdbdbd</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06039a">#fff1f1f1</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06039b">#ff000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06039c">#fffafafa</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06039d">#ff151515</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06039e">#ffff2222</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f06039f">#8a000000</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0603a0">#ff11aa11</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0603a1">#fff88300</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0603a2">#ffffffff</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0603a3">#ff3b3b3b</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0603a4">#e6616161</color>
+    <color name="APKTOOL_DUPLICATE_color_0x7f0603a5">#e6ffffff</color>
+</resources>

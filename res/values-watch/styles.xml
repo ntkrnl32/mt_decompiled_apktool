@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="APKTOOL_DUPLICATE_style_0x7f130067" parent="@style/APKTOOL_DUPLICATE_style_0x7f1300bc">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowElevation">0.0dip</item>
+    </style>
+    <style name="APKTOOL_DUPLICATE_style_0x7f13006e" parent="@style/APKTOOL_DUPLICATE_style_0x7f1300be">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowElevation">0.0dip</item>
+    </style>
+    <style name="APKTOOL_DUPLICATE_style_0x7f130096" parent="@style/APKTOOL_DUPLICATE_style_0x7f1300c3">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowElevation">0.0dip</item>
+    </style>
+</resources>

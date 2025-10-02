@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="APKTOOL_DUPLICATE_dimen_0x7f070002">48.0dip</dimen>
+    <dimen name="APKTOOL_DUPLICATE_dimen_0x7f07004e">12.0dip</dimen>
+    <dimen name="APKTOOL_DUPLICATE_dimen_0x7f070050">14.0dip</dimen>
+    <dimen name="APKTOOL_DUPLICATE_dimen_0x7f0700c6">544.0dip</dimen>
+    <dimen name="APKTOOL_DUPLICATE_dimen_0x7f07027b">450.0dip</dimen>
+    <dimen name="APKTOOL_DUPLICATE_dimen_0x7f07027c">600.0dip</dimen>
+    <dimen name="APKTOOL_DUPLICATE_dimen_0x7f07027e">24.0dip</dimen>
+    <dimen name="APKTOOL_DUPLICATE_dimen_0x7f070281">24.0dip</dimen>
+    <dimen name="APKTOOL_DUPLICATE_dimen_0x7f0702b4">20.0dip</dimen>
+    <dimen name="APKTOOL_DUPLICATE_dimen_0x7f0702b6">4.0dip</dimen>
+    <dimen name="APKTOOL_DUPLICATE_dimen_0x7f0702ba">96.0dip</dimen>
+    <dimen name="APKTOOL_DUPLICATE_dimen_0x7f0702bd">0.0dip</dimen>
+    <dimen name="APKTOOL_DUPLICATE_dimen_0x7f0702be">0.0dip</dimen>
+    <dimen name="APKTOOL_DUPLICATE_dimen_0x7f0702bf">104.0dip</dimen>
+    <dimen name="APKTOOL_DUPLICATE_dimen_0x7f0702c7">68.0dip</dimen>
+    <dimen name="APKTOOL_DUPLICATE_dimen_0x7f0702c9">28.0dip</dimen>
+    <dimen name="APKTOOL_DUPLICATE_dimen_0x7f0702ca">64.0dip</dimen>
+    <dimen name="APKTOOL_DUPLICATE_dimen_0x7f0702cb">32.0dip</dimen>
+    <dimen name="APKTOOL_DUPLICATE_dimen_0x7f0702cc">24.0dip</dimen>
+    <dimen name="APKTOOL_DUPLICATE_dimen_0x7f0702cd">32.0dip</dimen>
+</resources>

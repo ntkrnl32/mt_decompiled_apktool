@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="MT_Protector">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f030001">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f030002">
+        <item>Xml</item>
+        <item>String</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f030003">
+        <item>Xml</item>
+        <item>Resource Id</item>
+        <item>String</item>
+        <item>Integer</item>
+        <item>Color</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f030004">
+        <item>String</item>
+        <item>Reference</item>
+        <item>Attribute</item>
+        <item>Color</item>
+        <item>Int-dec</item>
+        <item>Int-hex</item>
+        <item>Boolean</item>
+        <item>Float</item>
+        <item>Dimension</item>
+        <item>Fraction</item>
+        <item>DynamicReference</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f030005">
+        <item>Xml</item>
+        <item>String</item>
+        <item>Resource Id</item>
+        <item>Color</item>
+        <item>Integer</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f030006">
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120153</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120154</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120155</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120156</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120157</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120158</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f030007">
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120153</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120154</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120155</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120156</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120157</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f030008">
+        <item>Auto</item>
+        <item>Enable</item>
+        <item>Disable</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f030009">
+        <item>Copy as Hex Text</item>
+        <item>Copy as Decimal Text</item>
+        <item>Copy as Binary Text</item>
+        <item>Copy as Ascii</item>
+        <item>Copy as Base64</item>
+        <item>Copy as SHA1</item>
+        <item>Copy as MD5</item>
+        <item>Copy as CRC32</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f03000a">
+        <item>yyyy-MM-dd HH:mm:ss</item>
+        <item>dd-MM-yyyy HH:mm:ss</item>
+        <item>HH:mm:ss dd-MM-yyyy</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f03000b">
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120227</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120222</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f03000c">
+        <item>Smali</item>
+        <item>String</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f03000d">
+        <item>Smali</item>
+        <item>Class name</item>
+        <item>Field name</item>
+        <item>Method name</item>
+        <item>String</item>
+        <item>Integer</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f03000e">
+        <item>Method Declaration</item>
+        <item>Field Declaration</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f03000f">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>Normal</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f030010">
+        <item>Application name</item>
+        <item>Package name</item>
+        <item>Apk file size</item>
+        <item>Install time</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f030011">
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f1202ff</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f1204a4</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f1207d3</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f030012">
+        <item>Small</item>
+        <item>Medium</item>
+        <item>Big</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f030013">
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f1207e8</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f1207e5</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f030014">
+        <item>Find all usages</item>
+        <item>Find the usages of put</item>
+        <item>Find the usages of get</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f030015">
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120391</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f12038b</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f12039b</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f1203a0</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120390</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120397</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f12039c</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f12039a</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f12039f</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120398</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f12039d</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120399</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f12039e</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f12038f</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f12038c</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f030016">
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120416</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120417</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120418</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120419</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f030017">
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120438</item>
+        <item>Azərbaycan</item>
+        <item>English</item>
+        <item>Spanish</item>
+        <item>Türk</item>
+        <item>Indonesia</item>
+        <item>Italiano</item>
+        <item>Беларуская</item>
+        <item>Русский</item>
+        <item>Українська</item>
+        <item>中文（简体）</item>
+        <item>中文（繁體）</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f030018">
+        <item>auto</item>
+        <item>az</item>
+        <item>en</item>
+        <item>es</item>
+        <item>tr</item>
+        <item>in</item>
+        <item>it</item>
+        <item>be</item>
+        <item>ru</item>
+        <item>uk</item>
+        <item>zh-rCN</item>
+        <item>zh-rTW</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f030019">
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120453</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f1204a4</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f1207d7</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f03001a">
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f1203b3</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f1203b2</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f1203b4</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f03001b">
+        <item>Home</item>
+        <item>Last path</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f03001c">
+        <item>Paste from Hex Text</item>
+        <item>Paste from Decimal Text</item>
+        <item>Paste from Binary Text</item>
+        <item>Paste from Ascii</item>
+        <item>Paste from Base64</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f03001d">
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120727</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120728</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120729</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f03001e">
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f12076d</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f12076f</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f12076e</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120770</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f12076c</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f12076b</item>
+        <item>@string/APKTOOL_DUPLICATE_string_0x7f120766</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f03001f">
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+        <item>14</item>
+        <item>15</item>
+        <item>16</item>
+        <item>17</item>
+        <item>18</item>
+        <item>19</item>
+        <item>20</item>
+        <item>21</item>
+        <item>22</item>
+        <item>23</item>
+        <item>24</item>
+        <item>25</item>
+        <item>26</item>
+        <item>27</item>
+        <item>28</item>
+        <item>29</item>
+        <item>30</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f030020">
+        <item>Normal</item>
+        <item>Monospace</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f030021">
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+        <item>14</item>
+        <item>15</item>
+        <item>16</item>
+        <item>17</item>
+        <item>18</item>
+        <item>19</item>
+        <item>20</item>
+        <item>21</item>
+        <item>22</item>
+        <item>23</item>
+        <item>24</item>
+        <item>25</item>
+        <item>26</item>
+        <item>27</item>
+        <item>28</item>
+        <item>29</item>
+        <item>30</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f030022">
+        <item>Replace All</item>
+        <item>Update and replace</item>
+        <item>Skip All</item>
+    </string-array>
+    <string-array name="APKTOOL_DUPLICATE_array_0x7f030023">
+        <item>Store</item>
+        <item>Fastest</item>
+        <item>Fast</item>
+        <item>Normal</item>
+        <item>Maximum</item>
+        <item>Ultra</item>
+        <item>APK mode</item>
+    </string-array>
+</resources>

@@ -1,0 +1,208 @@
+.class public final Ll/֨ܿ۟;
+.super Ljava/lang/Object;
+.source "9CL4"
+
+# interfaces
+.implements Ll/ܳۛ۟;
+.implements Ll/᩻ۡ֨;
+
+
+# instance fields
+.field public ֫:I
+
+.field public final synthetic ۛ:Ll/ۚܿ۟;
+
+.field public ۜ:I
+
+.field public ۧ:Ll/ܺܿ۟;
+
+
+# direct methods
+.method public constructor <init>(Ll/ۚܿ۟;)V
+    .locals 1
+
+    .line 294
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ll/֨ܿ۟;->ۛ:Ll/ۚܿ۟;
+
+    .line 295
+    new-instance v0, Ll/ܺܿ۟;
+
+    iget-object p1, p1, Ll/ۚܿ۟;->֫:Ll/᩵ܿ۟;
+
+    invoke-direct {v0, p1}, Ll/ܺܿ۟;-><init>(Ll/᩵ܿ۟;)V
+
+    iput-object v0, p0, Ll/֨ܿ۟;->ۧ:Ll/ܺܿ۟;
+
+    const/4 p1, 0x0
+
+    .line 296
+    iput p1, p0, Ll/֨ܿ۟;->ۜ:I
+
+    const/4 p1, -0x1
+
+    iput p1, p0, Ll/֨ܿ۟;->֫:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final forEachRemaining(Ljava/util/function/Consumer;)V
+    .locals 3
+
+    .line 333
+    iget-object v0, p0, Ll/֨ܿ۟;->ۛ:Ll/ۚܿ۟;
+
+    iget-object v0, v0, Ll/ۚܿ۟;->֫:Ll/᩵ܿ۟;
+
+    iget v0, v0, Ll/᩵ܿ۟;->ۛ:I
+
+    .line 334
+    :goto_0
+    iget v1, p0, Ll/֨ܿ۟;->ۜ:I
+
+    if-ge v1, v0, :cond_0
+
+    add-int/lit8 v2, v1, 0x1
+
+    .line 335
+    iput v2, p0, Ll/֨ܿ۟;->ۜ:I
+
+    iput v1, p0, Ll/֨ܿ۟;->֫:I
+
+    iget-object v2, p0, Ll/֨ܿ۟;->ۧ:Ll/ܺܿ۟;
+
+    iput v1, v2, Ll/ܺܿ۟;->֫:I
+
+    .line 336
+    invoke-interface {p1, v2}, Ljava/util/function/Consumer;->accept(Ljava/lang/Object;)V
+
+    goto :goto_0
+
+    :cond_0
+    return-void
+.end method
+
+.method public final hasNext()Z
+    .locals 2
+
+    .line 300
+    iget v0, p0, Ll/֨ܿ۟;->ۜ:I
+
+    iget-object v1, p0, Ll/֨ܿ۟;->ۛ:Ll/ۚܿ۟;
+
+    iget-object v1, v1, Ll/ۚܿ۟;->֫:Ll/᩵ܿ۟;
+
+    iget v1, v1, Ll/᩵ܿ۟;->ۛ:I
+
+    if-ge v0, v1, :cond_0
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final next()Ljava/lang/Object;
+    .locals 2
+
+    .line 306
+    invoke-virtual {p0}, Ll/֨ܿ۟;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    .line 307
+    iget v0, p0, Ll/֨ܿ۟;->ۜ:I
+
+    add-int/lit8 v1, v0, 0x1
+
+    iput v1, p0, Ll/֨ܿ۟;->ۜ:I
+
+    iput v0, p0, Ll/֨ܿ۟;->֫:I
+
+    iget-object v1, p0, Ll/֨ܿ۟;->ۧ:Ll/ܺܿ۟;
+
+    iput v0, v1, Ll/ܺܿ۟;->֫:I
+
+    return-object v1
+
+    .line 306
+    :cond_0
+    new-instance v0, Ljava/util/NoSuchElementException;
+
+    invoke-direct {v0}, Ljava/util/NoSuchElementException;-><init>()V
+
+    throw v0
+.end method
+
+.method public final remove()V
+    .locals 6
+
+    .line 313
+    iget v0, p0, Ll/֨ܿ۟;->֫:I
+
+    const/4 v1, -0x1
+
+    if-eq v0, v1, :cond_0
+
+    .line 314
+    iput v1, p0, Ll/֨ܿ۟;->֫:I
+
+    .line 315
+    iget-object v0, p0, Ll/֨ܿ۟;->ۛ:Ll/ۚܿ۟;
+
+    iget-object v2, v0, Ll/ۚܿ۟;->֫:Ll/᩵ܿ۟;
+
+    iget v3, v2, Ll/᩵ܿ۟;->ۛ:I
+
+    add-int/lit8 v4, v3, -0x1
+
+    iput v4, v2, Ll/᩵ܿ۟;->ۛ:I
+
+    iget v4, p0, Ll/֨ܿ۟;->ۜ:I
+
+    add-int/lit8 v5, v4, -0x1
+
+    iput v5, p0, Ll/֨ܿ۟;->ۜ:I
+
+    sub-int/2addr v3, v4
+
+    .line 316
+    iget-object v2, v2, Ll/᩵ܿ۟;->ۧ:[C
+
+    invoke-static {v2, v4, v2, v5, v3}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    .line 317
+    iget-object v0, v0, Ll/ۚܿ۟;->֫:Ll/᩵ܿ۟;
+
+    iget-object v0, v0, Ll/᩵ܿ۟;->ᩳᩳ:[C
+
+    iget v2, p0, Ll/֨ܿ۟;->ۜ:I
+
+    add-int/lit8 v4, v2, 0x1
+
+    invoke-static {v0, v4, v0, v2, v3}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    .line 318
+    iget-object v0, p0, Ll/֨ܿ۟;->ۧ:Ll/ܺܿ۟;
+
+    iput v1, v0, Ll/ܺܿ۟;->֫:I
+
+    return-void
+
+    .line 313
+    :cond_0
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    invoke-direct {v0}, Ljava/lang/IllegalStateException;-><init>()V
+
+    throw v0
+.end method

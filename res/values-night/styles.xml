@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="APKTOOL_DUPLICATE_style_0x7f13027f" parent="@style/APKTOOL_DUPLICATE_style_0x7f13027d" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f130280" parent="@style/APKTOOL_DUPLICATE_style_0x7f13027d" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f130281" parent="@style/APKTOOL_DUPLICATE_style_0x7f130286" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f130282" parent="@style/APKTOOL_DUPLICATE_style_0x7f130287" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f130283" parent="@style/APKTOOL_DUPLICATE_style_0x7f130288" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f130284" parent="@style/APKTOOL_DUPLICATE_style_0x7f130289" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f130285" parent="@style/APKTOOL_DUPLICATE_style_0x7f130292" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1302a1" parent="@style/APKTOOL_DUPLICATE_style_0x7f130299" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1302a2" parent="@style/APKTOOL_DUPLICATE_style_0x7f13029a" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1302a3" parent="@style/APKTOOL_DUPLICATE_style_0x7f13029b" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1302a4" parent="@style/APKTOOL_DUPLICATE_style_0x7f13029c" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1302a5" parent="@style/APKTOOL_DUPLICATE_style_0x7f13029d" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1302a6" parent="@style/APKTOOL_DUPLICATE_style_0x7f13029e" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1302a7" parent="@style/APKTOOL_DUPLICATE_style_0x7f13029f" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1302a8" parent="@style/APKTOOL_DUPLICATE_style_0x7f1302a0" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1302ab" parent="@style/APKTOOL_DUPLICATE_style_0x7f1302a9" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1302ac" parent="@style/APKTOOL_DUPLICATE_style_0x7f1302aa" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1302bb" parent="@style/APKTOOL_DUPLICATE_style_0x7f1302b7" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1302bc" parent="@style/APKTOOL_DUPLICATE_style_0x7f1302b8" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1302bd" parent="@style/APKTOOL_DUPLICATE_style_0x7f1302b9" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1302be" parent="@style/APKTOOL_DUPLICATE_style_0x7f1302b7" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1302bf" parent="@style/APKTOOL_DUPLICATE_style_0x7f1302b9" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1302c0" parent="@style/APKTOOL_DUPLICATE_style_0x7f1302cb" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1302c1" parent="@style/APKTOOL_DUPLICATE_style_0x7f1302cc" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1302c2" parent="@style/APKTOOL_DUPLICATE_style_0x7f1302cd" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1302c3" parent="@style/APKTOOL_DUPLICATE_style_0x7f1302ce" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1302c4" parent="@style/APKTOOL_DUPLICATE_style_0x7f1302cf" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1302c5" parent="@style/APKTOOL_DUPLICATE_style_0x7f1302d0" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1302c6" parent="@style/APKTOOL_DUPLICATE_style_0x7f1302d1" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1302c7" parent="@style/APKTOOL_DUPLICATE_style_0x7f1302d2" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1302c8" parent="@style/APKTOOL_DUPLICATE_style_0x7f1302d3" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1302c9" parent="@style/APKTOOL_DUPLICATE_style_0x7f1302e4" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1302ca" parent="@style/APKTOOL_DUPLICATE_style_0x7f1302e5" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1302ea" parent="@style/APKTOOL_DUPLICATE_style_0x7f1302e8" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f13030d" parent="@style/APKTOOL_DUPLICATE_style_0x7f13030c" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f13045b" parent="@style/APKTOOL_DUPLICATE_style_0x7f13045d" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f130460" parent="@style/APKTOOL_DUPLICATE_style_0x7f130461" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f130469" parent="@style/APKTOOL_DUPLICATE_style_0x7f130467" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f13046c" parent="@style/APKTOOL_DUPLICATE_style_0x7f13046a" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1304ad" parent="@style/APKTOOL_DUPLICATE_style_0x7f1304a9" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1304bb" parent="@style/APKTOOL_DUPLICATE_style_0x7f1304b9" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f1304d5" parent="@style/APKTOOL_DUPLICATE_style_0x7f1304d6" />
+</resources>

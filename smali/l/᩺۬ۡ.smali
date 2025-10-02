@@ -1,0 +1,21 @@
+.class public final Ll/᩺۬ۡ;
+.super Ll/᩺֨ۡ;
+.source "G60P"
+
+
+# instance fields
+.field public final synthetic ۛ:Ll/ܰ۬ۡ;
+
+
+# direct methods
+.method public constructor <init>(Ll/ܰ۬ۡ;)V
+    .locals 0
+
+    .line 50
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 160
+    iput-object p1, p0, Ll/᩺۬ۡ;->ۛ:Ll/ܰ۬ۡ;
+
+    return-void
+.end method

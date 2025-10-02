@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="MT_Protector">
+        <item quantity="one">Удалить исходный файл</item>
+        <item quantity="few">Удалить исходные файлы</item>
+        <item quantity="many">Удалить исходные файлы</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110001">
+        <item quantity="one">Удалить исходный файл после сжатия</item>
+        <item quantity="few">Удалить исходные файлы после сжатия</item>
+        <item quantity="many">Удалить исходные файлы после сжатия</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110002">
+        <item quantity="one">Удалить исходный файл после извлечения</item>
+        <item quantity="few">Удалить исходные файлы после извлечения</item>
+        <item quantity="many">Удалить исходные файлы после извлечения</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110003">
+        <item quantity="other">Перемотать на %d секунды вперед</item>
+        <item quantity="one">Перемотать на %d секунду вперед</item>
+        <item quantity="few">Перемотать на %d секунды вперед</item>
+        <item quantity="many">Перемотать на %d секунд вперед</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110004">
+        <item quantity="other">Перемотать на %d секунды назад</item>
+        <item quantity="one">Перемотать на %d секунду назад</item>
+        <item quantity="few">Перемотать на %d секунды назад</item>
+        <item quantity="many">Перемотать на %d секунд назад</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110005">
+        <item quantity="one">Файл: %d</item>
+        <item quantity="few">Файл: %d</item>
+        <item quantity="many">Файлы: %d</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110006">
+        <item quantity="one">Папка: %d</item>
+        <item quantity="few">Папки: %d</item>
+        <item quantity="many">Папки: %d</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110007">
+        <item quantity="other">%d нового уведомления</item>
+        <item quantity="one">%d новое уведомление</item>
+        <item quantity="few">%d новых уведомления</item>
+        <item quantity="many">%d новых уведомлений</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110008">
+        <item quantity="one">%d день назад</item>
+        <item quantity="few">%d дня назад</item>
+        <item quantity="many">%d дней назад</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110009">
+        <item quantity="one">%d час назад</item>
+        <item quantity="few">%d часа назад</item>
+        <item quantity="many">%d часов назад</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f11000a">
+        <item quantity="one">%d минуту назад</item>
+        <item quantity="few">%d минуты назад</item>
+        <item quantity="many">%d минут назад</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f11000b">
+        <item quantity="one">%d секунду назад</item>
+        <item quantity="few">%d секунды назад</item>
+        <item quantity="many">%d секунд назад</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f11000c">
+        <item quantity="one">%d интерфейс</item>
+        <item quantity="few">%d интерфейса</item>
+        <item quantity="many">%d интерфейсов</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f11000d">
+        <item quantity="one">%d переводчик</item>
+        <item quantity="few">%d переводчика</item>
+        <item quantity="many">%d переводчиков</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f11000e">
+        <item quantity="one">Разделить на %d файл</item>
+        <item quantity="few">Разделить на %d файлов</item>
+        <item quantity="many">Разделить на %d файлов</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f11000f">
+        <item quantity="one">%d задача выполняется</item>
+        <item quantity="few">%d задач выполняется</item>
+        <item quantity="many">%d задач выполняется</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110010">
+        <item quantity="one">%d сессия</item>
+        <item quantity="few">%d сессии</item>
+        <item quantity="many">%d сессий</item>
+    </plurals>
+    <plurals name="APKTOOL_DUPLICATE_plurals_0x7f110011">
+        <item quantity="one">VIP истекает через %d день</item>
+        <item quantity="few">VIP истекает через %d дней</item>
+        <item quantity="many">VIP истекает через %d дней</item>
+    </plurals>
+</resources>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="MT_Protector">220</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0001">150</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0002">150</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0003">150</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0004">127</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0005">150</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0006">2</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0007">300</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0008">33</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0009">100</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b000a">320</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b000b">999</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b000c">100</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b000d">100</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b000e">75</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b000f">120</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0010">100</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0011">700</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0012">800</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0013">900</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0014">1000</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0015">450</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0016">500</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0017">550</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0018">600</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0019">250</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b001a">300</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b001b">350</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b001c">400</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b001d">50</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b001e">100</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b001f">150</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0020">200</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0021">0</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0022">0</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0023">0</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0024">0</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0025">0</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0026">0</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0027">0</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0028">300</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0029">350</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b002a">200</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b002b">250</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b002c">75</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b002d">150</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b002e">0</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b002f">4</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0030">100</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0031">100</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0032">1</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0033">1</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0034">3</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0035">75</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0036">120</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0037">100</integer>
+    <item type="integer" name="APKTOOL_DUPLICATE_integer_0x7f0b0038">@integer/APKTOOL_DUPLICATE_integer_0x7f0b0019</item>
+    <item type="integer" name="APKTOOL_DUPLICATE_integer_0x7f0b0039">@integer/APKTOOL_DUPLICATE_integer_0x7f0b001f</item>
+    <item type="integer" name="APKTOOL_DUPLICATE_integer_0x7f0b003a">@integer/APKTOOL_DUPLICATE_integer_0x7f0b001e</item>
+    <item type="integer" name="APKTOOL_DUPLICATE_integer_0x7f0b003b">@integer/APKTOOL_DUPLICATE_integer_0x7f0b001e</item>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b003c">16</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b003d">32</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b003e">32</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b003f">52</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0040">250</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0041">2</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0042">1</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0043">0</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0044">1</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0045">0</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0046">200</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0b0047">999</integer>
+</resources>

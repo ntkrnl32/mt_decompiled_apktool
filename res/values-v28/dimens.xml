@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="dimen" name="APKTOOL_DUPLICATE_dimen_0x7f070251">0.16</item>
+    <item type="dimen" name="APKTOOL_DUPLICATE_dimen_0x7f070252">0.17</item>
+    <item type="dimen" name="APKTOOL_DUPLICATE_dimen_0x7f070253">0.4</item>
+    <item type="dimen" name="APKTOOL_DUPLICATE_dimen_0x7f070254">0.1</item>
+    <item type="dimen" name="APKTOOL_DUPLICATE_dimen_0x7f0702f2">0.24</item>
+    <item type="dimen" name="APKTOOL_DUPLICATE_dimen_0x7f0702f3">0.4</item>
+    <item type="dimen" name="APKTOOL_DUPLICATE_dimen_0x7f0702f4">0.4</item>
+    <item type="dimen" name="APKTOOL_DUPLICATE_dimen_0x7f0702f5">0.24</item>
+    <item type="dimen" name="APKTOOL_DUPLICATE_dimen_0x7f0702f6">0.12</item>
+    <item type="dimen" name="APKTOOL_DUPLICATE_dimen_0x7f0702f7">0.2</item>
+    <item type="dimen" name="APKTOOL_DUPLICATE_dimen_0x7f0702f8">0.2</item>
+    <item type="dimen" name="APKTOOL_DUPLICATE_dimen_0x7f0702f9">0.12</item>
+</resources>

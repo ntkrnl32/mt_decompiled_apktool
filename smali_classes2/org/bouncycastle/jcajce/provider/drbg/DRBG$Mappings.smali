@@ -1,0 +1,51 @@
+.class public Lorg/bouncycastle/jcajce/provider/drbg/DRBG$Mappings;
+.super Lorg/bouncycastle/jcajce/provider/util/AsymmetricAlgorithmProvider;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Lorg/bouncycastle/jcajce/provider/util/AsymmetricAlgorithmProvider;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public configure(Lorg/bouncycastle/jcajce/provider/config/ConfigurableProvider;)V
+    .locals 4
+
+    .line 2
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 5
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 8
+    invoke-static {}, Lorg/bouncycastle/jcajce/provider/drbg/DRBG;->access$000()Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "$Default"
+
+    const-string v3, "SecureRandom.DEFAULT"
+
+    .line 0
+    invoke-static {v1, v2, v3, v0, p1}, Ll/᩵۠ܶ;->ᩳ(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/StringBuilder;Lorg/bouncycastle/jcajce/provider/config/ConfigurableProvider;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-static {}, Lorg/bouncycastle/jcajce/provider/drbg/DRBG;->access$000()Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "$NonceAndIV"
+
+    const-string v3, "SecureRandom.NONCEANDIV"
+
+    invoke-static {v1, v2, v3, v0, p1}, Ll/۠ۗ᩻;->ᩳ(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/StringBuilder;Lorg/bouncycastle/jcajce/provider/config/ConfigurableProvider;)V
+
+    return-void
+.end method
